@@ -1,0 +1,127 @@
+
+[
+    {
+        "question": "What are the university opening hours?",
+        "answer": "The university is open from 9 AM to 5 PM."
+    },
+    {
+        "question": "When does the university open?",
+        "answer": "The university is open from 9 AM to 5 PM."
+    },
+    {
+        "question": "When does the university close?",
+        "answer": "The university closes at 5 PM."
+    },
+    {
+        "question": "What time do classes start?",
+        "answer": "Classes generally start at 9 AM."
+    },
+    {
+        "question": "What are the university working hours?",
+        "answer": "The university is open from 9 AM to 5 PM."
+    },
+    {
+        "question": "Where is the university located?",
+        "answer": "The university is located in Lahore."
+    },
+    {
+        "question": "What is the university address?",
+        "answer": "The university is located in Lahore."
+    },
+    {
+        "question": "Which city is the university in?",
+        "answer": "The university is located in Lahore."
+    },
+    {
+        "question": "How can I contact the university?",
+        "answer": "You can contact the university through email."
+    },
+    {
+        "question": "What is the university contact method?",
+        "answer": "You can contact the university through email."
+    },
+    {
+        "question": "How can I send an email to the university?",
+        "answer": "You can contact the university through email."
+    },
+    {
+        "question": "What courses are available?",
+        "answer": "We offer computer science, business and engineering courses."
+    },
+    {
+        "question": "Which programs does the university offer?",
+        "answer": "We offer computer science, business and engineering courses."
+    },
+    {
+        "question": "Can I study computer science?",
+        "answer": "Yes, computer science is one of the programs offered."
+    },
+    {
+        "question": "Does the university offer engineering?",
+        "answer": "Yes, engineering courses are available."
+    },
+    {
+        "question": "Does the university offer business studies?",
+        "answer": "Yes, business courses are available."
+    },
+    {
+        "question": "How can I apply for admission?",
+        "answer": "You can apply through the university admission portal."
+    },
+    {
+        "question": "Where can I submit my admission application?",
+        "answer": "You can apply through the university admission portal."
+    },
+    {
+        "question": "What is the admission procedure?",
+        "answer": "You can apply through the university admission portal."
+    },
+    {
+        "question": "How do I get admission?",
+        "answer": "You can apply through the university admission portal."
+    },
+    {
+        "question": "Is there an online admission portal?",
+        "answer": "Yes, you can apply through the university admission portal."
+    },
+    {
+        "question": "What documents are required for admission?",
+        "answer": "You should check the university admission portal for the required documents."
+    },
+    {
+        "question": "When does admission start?",
+        "answer": "Admission dates are announced through the university admission portal."
+    },
+    {
+        "question": "How can I check my admission status?",
+        "answer": "You can check your admission status through the university admission portal."
+    },
+    {
+        "question": "Does the university offer scholarships?",
+        "answer": "Please contact the university administration for information about available scholarships."
+    },
+    {
+        "question": "How can I apply for a scholarship?",
+        "answer": "Please contact the university administration for scholarship application details."
+    },
+    {
+        "question": "Is financial assistance available?",
+        "answer": "Please contact the university administration for information about financial assistance."
+    },
+    {
+        "question": "Is there a library on campus?",
+        "answer": "Please contact the university administration for information about library facilities."
+    },
+    {
+        "question": "Does the university have a computer lab?",
+        "answer": "Please contact the university administration for information about computer lab facilities."
+    },
+    {
+        "question": "Is hostel accommodation available?",
+        "answer": "Please contact the university administration for hostel accommodation details."
+    },
+    {
+        "question": "Is transport available for students?",
+        "answer": "Please contact the university administration for information about student transport."
+    }
+]
